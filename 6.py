@@ -1,8 +1,8 @@
-Nama = "andi"
-Nama_ikut_lomba = ["andi","budi","citra"]
+Nama = "eka"
+Nama_ikut_lomba = ["irwan","imam","ridwa"]
 Hasil = Nama in Nama_ikut_lomba
 
-print ("apa citra terdaftar : ",Hasil)
+print ("apa eke terdaftar : ",Hasil)
 
 Kalimat = "Saya suka belajar python"
 target = "python"
